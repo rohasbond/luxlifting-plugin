@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "luxlifting": {
+      "type": "http",
+      "url": "${LUXLIFTING_MCP_URL:-https://luxlifting.eu/mcp}",
+      "headers": { "Authorization": "Bearer ${user_config.api_key}" }
+    }
+  }
+}

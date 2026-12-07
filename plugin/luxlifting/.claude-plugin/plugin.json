@@ -1,0 +1,17 @@
+{
+  "name": "luxlifting",
+  "displayName": "LuxLifting",
+  "version": "1.0.0",
+  "description": "Админка luxlifting.eu через MCP: товары, тексты, заявки, публикация, сервер для Root. Правила роли сервер отдаёт при подключении.",
+  "author": { "name": "Alex Bond" },
+  "homepage": "https://luxlifting.eu/manager/",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Ключ LuxLifting (llk_…)",
+      "description": "Личный ключ из админки: «Пользователи» → «Выдать ключ». Хранится в защищённом хранилище системы, не в файлах.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

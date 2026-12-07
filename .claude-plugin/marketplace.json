@@ -1,0 +1,12 @@
+{
+  "name": "luxlifting",
+  "description": "LuxLifting: подключение ИИ-агента к админке luxlifting.eu",
+  "owner": { "name": "Alex Bond" },
+  "plugins": [
+    {
+      "name": "luxlifting",
+      "source": "./plugin/luxlifting",
+      "description": "Админка luxlifting.eu через MCP: товары, тексты, заявки, публикация, сервер для Root. Правила роли сервер отдаёт при подключении."
+    }
+  ]
+}
