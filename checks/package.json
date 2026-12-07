@@ -1,0 +1,15 @@
+{
+  "name": "luxlifting-checks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Проверка сайта luxlifting.eu перед публикацией вёрстки и после неё",
+  "type": "module",
+  "scripts": {
+    "setup": "playwright-core install webkit",
+    "check": "node run.mjs",
+    "quick": "node run.mjs https://luxlifting.eu --quick"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.1"
+  }
+}
